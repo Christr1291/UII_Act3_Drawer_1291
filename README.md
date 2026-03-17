@@ -1,0 +1,11 @@
+# myapp
+
+#prompt
+en lenguaje dart crea un Drawer con 4 opciones, encabezado: imagen del negocio, utiliza esta: https://raw.githubusercontent.com/Christr1291/imagenes_de_github/refs/heads/main/557046290-96b52817-1769-49bb-b32d-5528120eb4c8.png, agreaga el nombre de la empresa que es "compucompra", inventa una direccion, telefono y email. en el Listile, habran las siguientes opciones:texto y acción para abrir  pagina según opción de listile, (productos), otra opcion va a ser la de perfil, y la ultima es la de rastreo de pedido, en el Listile, segun cada opcion debe haber un icono diferente para cada opcion y debe de ser funcional al dar clic y llevar a sus paginas correspondientes. En cada pagina una imagen centrada de 200x200 desde la red  (desde github)que son las siguientes:https://raw.githubusercontent.com/Christr1291/imagenes_de_github/refs/heads/main/51UTK4mHf9L._AC_UF1000%2C1000_QL80_.jpg, https://raw.githubusercontent.com/Christr1291/imagenes_de_github/refs/heads/main/557047558-64f097b8-b234-4550-bb07-cf7f3504c1c3.png, https://raw.githubusercontent.com/Christr1291/imagenes_de_github/refs/heads/main/557047766-4123f606-13c5-4b49-8c3c-46c1a170be2c.png, https://raw.githubusercontent.com/Christr1291/imagenes_de_github/refs/heads/main/557047869-0171fd28-cdcb-4dea-85ca-f2058c26a4f0.png, https://raw.githubusercontent.com/Christr1291/imagenes_de_github/refs/heads/main/Tipos-de-torres-chasis-o-cajas-para-PC-4.jpg, https://raw.githubusercontent.com/Christr1291/imagenes_de_github/refs/heads/main/download.jpg, utiliza colores enfocados y que combinen con el azul, un diseño elegante, utiliza rutas nombradas para navegar entre paginas desde drawer, puedes separar las paginas en documentos distintos por favor, es decir podrias crear una carpeta llamada "paginas" y dentro de estas las paginas a las que me debe de redireccionar cuando seleccione cada opcion
+
+#web
+![alt text](image-1.png)
+![alt text](image.png)
+![alt text](image-2.png)
+![alt text](image-3.png)
+![alt text](image-4.png)
